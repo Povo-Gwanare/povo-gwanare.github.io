@@ -1,0 +1,140 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: site_settings
+    label: Configurações do site
+    type: file
+    path: data/site-settings.json
+    format: json
+    fields:
+      - name: homepage_lead
+        label: Texto principal da página inicial
+        type: text
+      - name: intro_lead
+        label: Texto de apresentação
+        type: text
+      - name: intro_detail
+        label: Complemento da apresentação
+        type: text
+      - name: language_description
+        label: Texto da seção Língua Tupyjó
+        type: text
+      - name: footer_description
+        label: Texto do rodapé
+        type: string
+      - name: contact_email
+        label: E-mail de contato
+        type: string
+      - name: instagram_url
+        label: Endereço do Instagram
+        type: string
+      - name: logo_image
+        label: Logotipo do site
+        type: image
+      - name: hero_image
+        label: Fotografia principal
+        type: image
+      - name: author_photo
+        label: Foto do autor
+        type: image
+
+  - name: dictionary_edits
+    label: Dicionário · adicionar e corrigir verbetes
+    type: file
+    path: data/dictionary-edits.json
+    format: json
+    list: true
+    fields:
+      - name: action
+        label: O que deseja fazer?
+        type: select
+        options:
+          values:
+            - { value: adicionar, label: Adicionar novo verbete }
+            - { value: corrigir, label: Corrigir verbete existente }
+            - { value: excluir, label: Excluir verbete }
+      - name: direction
+        label: Sentido do dicionário
+        type: select
+        options:
+          values:
+            - { value: tupyjo-pt, label: Tupyjó → Português }
+            - { value: pt-tupyjo, label: Português → Tupyjó }
+      - name: target_word
+        label: Palavra original (para corrigir ou excluir)
+        type: string
+        description: Para corrigir ou excluir, informe exatamente como a palavra aparece atualmente no dicionário. Para adicionar, deixe vazio.
+      - name: word
+        label: Palavra / verbete
+        type: string
+        description: Para adicionar, informe a nova palavra. Para corrigir, informe a forma final desejada.
+      - name: part_of_speech
+        label: Classe gramatical
+        type: string
+        description: Ex.: Sub, Verbo, Adj, Adv. Preserve a abreviação usada na obra.
+      - name: definition
+        label: Significado / tradução
+        type: text
+      - name: page
+        label: Página da obra
+        type: number
+      - name: editorial_note
+        label: Observação privada de edição
+        type: text
+        description: Campo de controle editorial; não é exibido aos visitantes.
+
+  - name: pages
+    label: Páginas do site · editor avançado
+    type: group
+    items:
+      - name: home_page
+        label: Página inicial (HTML)
+        type: file
+        path: index.html
+        format: code
+      - name: history_page
+        label: História (HTML)
+        type: file
+        path: historia.html
+        format: code
+      - name: territory_page
+        label: Território (HTML)
+        type: file
+        path: territorio.html
+        format: code
+      - name: worldview_page
+        label: Cosmovisão (HTML)
+        type: file
+        path: religiao.html
+        format: code
+      - name: grammar_page
+        label: Gramática (HTML)
+        type: file
+        path: gramatica.html
+        format: code
+      - name: encyclopedia_page
+        label: Enciclopédia (HTML)
+        type: file
+        path: enciclopedia.html
+        format: code
+      - name: documents_page
+        label: Documentos (HTML)
+        type: file
+        path: documentos.html
+        format: code
+      - name: about_page
+        label: Sobre o projeto (HTML)
+        type: file
+        path: sobre.html
+        format: code
+      - name: contact_page
+        label: Contato (HTML)
+        type: file
+        path: contato.html
+        format: code
+
+settings:
+  content:
+    merge: true

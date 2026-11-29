@@ -3,22 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#30251d">
-  <meta name="description" content="Povo Guanaré: acervo digital de história, língua, memória e cultura.">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Povo Gwanaré: acervo digital de história, língua, memória e conhecimentos associados ao povo Gwanaré.">
+  <meta property="og:title" content="Povo Gwanaré | História, língua e memória">
+  <meta property="og:description" content="Um acervo digital de história, língua, memória e conhecimentos associados ao povo Gwanaré.">
   <title>Povo Gwanaré | História, língua e memória</title>
-  <link rel="stylesheet" href="assets/style.css">
-  <link rel="stylesheet" href="assets/brand-identity.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Povo Guanaré, início">
-      <img class="brand-logo" src="assets/logo-gwanare.png" alt="Símbolo do povo Guanaré">
-      <span><strong>POVO GUANARÉ</strong><small>HISTÓRIA · LÍNGUA · MEMÓRIA</small></span>
+    <a class="brand" href="#inicio" aria-label="Povo Gwanaré, início">
+      <img class="brand-logo" src="assets/logo-gwanare.png" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <span class="brand-symbol" aria-hidden="true" hidden>GW</span>
+      <span class="brand-copy">
+        <strong>POVO GWANARÉ</strong>
+        <small>HISTÓRIA · LÍNGUA · MEMÓRIA</small>
+      </span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav id="mainNav">
-      <a href="#sobre">O povo</a><a href="#lingua">Língua Tupyjó</a>
-      <a href="#dicionario">Dicionário</a><a href="historia.html">História</a><a href="territorio.html">Território</a><a href="religiao.html">Cosmovisão</a><a href="sobre.html">Sobre</a><a href="gramatica.html">Gramática</a><a href="enciclopedia.html">Enciclopédia</a><a href="documentos.html">Documentos</a>
+
+    <button class="menu-toggle" id="menuToggle" type="button"
+      aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+
+    <nav id="mainNav" aria-label="Navegação principal">
+      <a href="#sobre">O povo</a>
+      <a href="#lingua">Língua Tupyjó</a>
+      <a href="#dicionario">Dicionário</a>
+      <a href="historia.html">História</a>
+      <a href="territorio.html">Território</a>
+      <a href="religiao.html">Cosmovisão</a>
+      <a href="gramatica.html">Gramática</a>
+      <a href="enciclopedia.html">Enciclopédia</a>
+      <a href="documentos.html">Documentos</a>
+      <a href="sobre.html">Sobre</a>
     </nav>
   </header>
 
@@ -29,34 +48,34 @@
         <p class="eyebrow">UM ACERVO DIGITAL DE MEMÓRIA</p>
         <h1>Povo<br><em>Gwanaré</em></h1>
         <p class="hero-lead">História, língua e conhecimentos reunidos para preservar e compartilhar a memória de um povo.</p>
-        <a class="button button-light" href="#sobre">Conheça o projeto <span>↗</span></a>
+        <a class="button button-light" href="#sobre">Conheça o projeto <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="hero-note">MEMÓRIA • IDENTIDADE • CONHECIMENTO</div>
+      <div class="hero-note">MEMÓRIA · IDENTIDADE · CONHECIMENTO</div>
     </section>
 
     <section class="intro section-wrap" id="sobre">
       <div class="section-kicker">01 / APRESENTAÇÃO</div>
       <div class="intro-grid">
         <h2>Um espaço para<br><em>conhecer e preservar.</em></h2>
-        <div>
-          <p class="large-copy">O Povo Guanaré é um projeto de acervo digital dedicado à história, à língua Tupyjó e aos conhecimentos associados ao povo Guanaré.</p>
-          <p>O ponto de partida é a obra <i>Povo Guanaré: História e Idioma</i>, de Gustavo Monteiro Alves. O conteúdo está organizado em áreas de consulta dedicadas à história, à língua, à cultura e à memória Guanaré.</p>
+        <div class="intro-copy">
+          <p class="large-copy">O Povo Gwanaré é um projeto de acervo digital dedicado à história, à língua Tupyjó e aos conhecimentos associados ao povo Gwanaré.</p>
+          <p>O ponto de partida é a obra <i>Povo Guanaré: História e Idioma</i>, de Gustavo Monteiro Alves. O conteúdo do livro será organizado em áreas de consulta dedicadas à história, à língua, à cultura e à memória Gwanaré. A grafia original será preservada em títulos e transcrições da obra.</p>
         </div>
       </div>
     </section>
 
     <section class="feature-band" id="lingua">
       <div class="section-wrap feature-grid">
-        <div>
+        <div class="feature-copy">
           <div class="section-kicker light-kicker">02 / LÍNGUA</div>
           <h2>A língua<br><em>Tupyjó</em></h2>
-          <p>Conheça o alfabeto Abaçá, a pronúncia, a gramática e o vocabulário da língua Tupyjó.</p>
-          <a class="text-link" href="#dicionario">Acessar o dicionário <span>→</span></a>
+          <p>Conheça o alfabeto Abaçá, a pronúncia, a gramática e o vocabulário da língua Tupyjó, conforme os registros da obra de referência.</p>
+          <a class="text-link" href="#dicionario">Acessar o dicionário <span aria-hidden="true">→</span></a>
         </div>
         <div class="alphabet-card">
-          <span class="card-label">ALFABETO</span>
-          <div class="alphabet">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Ø</div>
-          <p>O livro apresenta o Abaçá como um alfabeto de 27 letras e descreve também dígrafos e diacríticos específicos.</p>
+          <span class="card-label">ALFABETO ABAÇÁ</span>
+          <div class="alphabet" aria-label="Letras apresentadas no alfabeto">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Ø</div>
+          <p>A obra apresenta o Abaçá como um alfabeto de 27 letras e também descreve dígrafos e sinais específicos. A apresentação completa deverá respeitar a grafia e as explicações do livro.</p>
         </div>
       </div>
     </section>
@@ -64,9 +83,10 @@
     <section class="dictionary section-wrap" id="dicionario">
       <div class="section-kicker">03 / CONSULTA</div>
       <div class="dictionary-heading">
-        <div><h2>Dicionário<br><em>Tupyjó.</em></h2></div>
-        <p>Pesquise palavras em Tupyjó e encontre seus significados em português, ou faça a busca no sentido inverso.</p>
+        <h2>Dicionário<br><em>Tupyjó.</em></h2>
+        <p>Pesquise palavras em Tupyjó e consulte seus significados em português, ou faça a busca no sentido inverso.</p>
       </div>
+
       <div class="search-panel">
         <div class="dictionary-controls">
           <div class="direction-switch" role="group" aria-label="Direção da pesquisa">
@@ -78,6 +98,7 @@
             <input id="searchInput" type="search" placeholder="Digite uma palavra em Tupyjó..." autocomplete="off" spellcheck="false">
             <button id="clearSearch" type="button">Limpar</button>
           </div>
+          <p class="dictionary-hint">A busca considera os registros disponíveis no acervo. A grafia dos verbetes deve ser preservada conforme a fonte.</p>
           <div class="dictionary-status" id="dictionaryStatus" aria-live="polite">Carregando o dicionário…</div>
         </div>
         <div id="dictionaryResults" class="results" aria-live="polite"></div>
@@ -94,25 +115,61 @@
         <div class="section-kicker light-kicker">04 / ACERVO</div>
         <h2>Conhecimento em<br><em>camadas.</em></h2>
         <div class="archive-grid">
-          <article><span>01</span><h3>História</h3><p>Registros históricos e referências sobre o povo Guanaré.</p><a class="text-link" href="historia.html">Explorar história <span>→</span></a></article>
-          <article><span>02</span><h3>Gramática</h3><p>Alfabeto, pronúncia, estrutura das palavras e construção de frases.</p><a class="text-link" href="gramatica.html">Consultar gramática <span>→</span></a></article>
-          <article><span>03</span><h3>Enciclopédia</h3><p>Registros de fauna, flora, natureza, corpo, mitologia e conhecimentos reunidos na obra.</p><a class="text-link" href="enciclopedia.html">Explorar enciclopédia <span>→</span></a></article>
-          <article><span>04</span><h3>Documentos</h3><p>Obra de referência, percurso da pesquisa e critérios de organização do acervo.</p><a class="text-link" href="documentos.html">Consultar documentos <span>→</span></a></article>
-          <article><span>05</span><h3>Território</h3><p>Área geográfica, ocupação e deslocamentos sazonais.</p><a class="text-link" href="territorio.html">Conhecer o território <span>→</span></a></article>
-          <article><span>06</span><h3>Cosmovisão</h3><p>Divindades, espíritos e relações com a natureza.</p><a class="text-link" href="religiao.html">Explorar cosmovisão <span>→</span></a></article>
-          <article><span>07</span><h3>Sobre o projeto</h3><p>Objetivos, autoria, pesquisa e critérios editoriais do acervo.</p><a class="text-link" href="sobre.html">Conhecer o projeto <span>→</span></a></article>
+          <article>
+            <span class="archive-number">01</span>
+            <h3>História</h3>
+            <p>Registros históricos e referências sobre o povo Gwanaré.</p>
+            <a class="text-link" href="historia.html">Explorar história <span aria-hidden="true">→</span></a>
+          </article>
+          <article>
+            <span class="archive-number">02</span>
+            <h3>Gramática</h3>
+            <p>Alfabeto, pronúncia, estrutura das palavras e construção de frases.</p>
+            <a class="text-link" href="gramatica.html">Consultar gramática <span aria-hidden="true">→</span></a>
+          </article>
+          <article>
+            <span class="archive-number">03</span>
+            <h3>Enciclopédia</h3>
+            <p>Registros de fauna, flora, natureza, corpo, mitologia e conhecimentos reunidos na obra.</p>
+            <a class="text-link" href="enciclopedia.html">Explorar enciclopédia <span aria-hidden="true">→</span></a>
+          </article>
+          <article>
+            <span class="archive-number">04</span>
+            <h3>Documentos</h3>
+            <p>Obra de referência, percurso da pesquisa e critérios de organização do acervo.</p>
+            <a class="text-link" href="documentos.html">Consultar documentos <span aria-hidden="true">→</span></a>
+          </article>
+          <article>
+            <span class="archive-number">05</span>
+            <h3>Território</h3>
+            <p>Informações geográficas, ocupação e deslocamentos conforme os registros consultados.</p>
+            <a class="text-link" href="territorio.html">Conhecer o território <span aria-hidden="true">→</span></a>
+          </article>
+          <article>
+            <span class="archive-number">06</span>
+            <h3>Cosmovisão</h3>
+            <p>Registros sobre espiritualidade, narrativas e relações com a natureza presentes na obra.</p>
+            <a class="text-link" href="religiao.html">Explorar cosmovisão <span aria-hidden="true">→</span></a>
+          </article>
+          <article>
+            <span class="archive-number">07</span>
+            <h3>Sobre o projeto</h3>
+            <p>Objetivos, autoria, pesquisa e critérios editoriais do acervo.</p>
+            <a class="text-link" href="sobre.html">Conhecer o projeto <span aria-hidden="true">→</span></a>
+          </article>
         </div>
       </div>
     </section>
-
-
   </main>
 
-  <footer>
-    <div class="footer-brand">POVO GUANARÉ</div>
-    <p>Acervo digital de história, língua e memória.</p>
-    <small>Projeto em desenvolvimento · Acesso público</small>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">POVO GWANARÉ</div>
+      <p>Acervo digital de história, língua e memória.</p>
+      <small>Projeto em desenvolvimento · Acesso público</small>
+    </div>
   </footer>
-  <script src="assets/app.js"></script>
+
+  <script src="app.js"></script>
 </body>
 </html>

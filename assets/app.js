@@ -144,27 +144,76 @@
     }
   }
 
+  async function loadCollectionAdditions() {
+    const apiUrl = 'https://api.github.com/repos/Povo-Gwanare/povo-gwanare.github.io/contents/data/dictionary-entries?ref=main';
+    const response = await fetch(apiUrl, {
+      cache: 'no-store',
+      headers: { Accept: 'application/vnd.github+json' }
+    });
+
+    if (response.status === 404) return [];
+    if (!response.ok) {
+      throw new Error(`GitHub API respondeu com HTTP ${response.status} ao consultar novos verbetes.`);
+    }
+
+    const files = await response.json();
+    if (!Array.isArray(files)) return [];
+
+    const jsonFiles = files.filter(file =>
+      file && file.type === 'file' && typeof file.name === 'string' && file.name.toLowerCase().endsWith('.json')
+    );
+
+    const records = await Promise.all(jsonFiles.map(async file => {
+      try {
+        const itemResponse = await fetch(file.download_url, { cache: 'no-store' });
+        if (!itemResponse.ok) return null;
+        return await itemResponse.json();
+      } catch (error) {
+        console.warn('Não foi possível abrir o verbete adicional:', file.name, error);
+        return null;
+      }
+    }));
+
+    return records.filter(Boolean).map(item => ({
+      ...item,
+      action: 'adicionar'
+    }));
+  }
+
   async function loadDictionary() {
     if (!input || !results || !status) return;
     status.textContent = 'Carregando o dicionário…';
     try {
-      const [baseResponse, editsResponse] = await Promise.all([
+      const [baseResponse, legacyEditsResponse, collectionAdditions] = await Promise.all([
         fetch(DATA_URL, { cache: 'no-store' }),
-        fetch(EDITS_URL, { cache: 'no-store' })
+        fetch(EDITS_URL, { cache: 'no-store' }).catch(() => null),
+        loadCollectionAdditions().catch(error => {
+          console.warn('Não foi possível consultar novos verbetes cadastrados no painel:', error);
+          return [];
+        })
       ]);
+
       if (!baseResponse.ok) throw new Error('Não foi possível carregar assets/dictionary.json.');
       const baseData = await baseResponse.json();
-      const edits = editsResponse.ok ? await editsResponse.json() : [];
+      const legacyEdits = legacyEditsResponse && legacyEditsResponse.ok
+        ? await legacyEditsResponse.json()
+        : [];
+
       if (!Array.isArray(baseData.entries)) throw new Error('Formato da base original não reconhecido.');
-      const result = applyDictionaryEdits(baseData.entries, Array.isArray(edits) ? edits : []);
+      const allEdits = [
+        ...(Array.isArray(legacyEdits) ? legacyEdits : []),
+        ...collectionAdditions
+      ];
+      const result = applyDictionaryEdits(baseData.entries, allEdits);
       entries = result.entries;
+
       status.dataset.baseCount = String(baseData.entries.length);
       status.dataset.customAdded = String(result.added);
       render();
     } catch (error) {
       console.error('Falha ao carregar o dicionário:', error);
       status.textContent = 'Não foi possível carregar o dicionário.';
-      results.innerHTML = '<div class="no-results"><strong>Falha ao abrir a base de dados.</strong><p>Confira se assets/dictionary.json e data/dictionary-edits.json estão disponíveis no repositório.</p></div>';
+      results.innerHTML = '<div class="no-results"><strong>Falha ao abrir a base de dados.</strong><p>Confira se assets/dictionary.json e data/dictionary-entries estão disponíveis no repositório.</p></div>';
       if (pagination) pagination.hidden = true;
     }
   }

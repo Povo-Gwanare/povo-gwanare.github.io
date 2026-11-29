@@ -45,54 +45,53 @@ content:
         label: Biografia do autor
         type: text
 
-  - name: dictionary_edits
-    label: Dicionário · verbetes e correções
-    type: file
-    path: data/dictionary-edits.json
+  - name: dictionary_entries
+    label: Dicionário · adicionar verbetes
+    type: collection
+    path: data/dictionary-entries
     format: json
-    list: true
+    filename: "{id}.json"
+    create:
+      label: Adicionar verbete
+    subfolders: false
+    view:
+      primary: word
+      fields: [direction, word, definition, part_of_speech, page]
+      sort: word
+      search: [word, definition]
+      default:
+        sort: word
+        order: asc
     fields:
-      - name: action
-        label: Operação
-        type: select
-        options:
-          values:
-            - { value: adicionar, label: Adicionar verbete }
-            - { value: corrigir, label: Corrigir verbete existente }
-            - { value: excluir, label: Excluir verbete }
+      - name: id
+        label: Identificador
+        type: uuid
+        hidden: true
       - name: direction
-        label: Direção
+        label: Sentido do dicionário
         type: select
+        required: true
+        default: tupyjo-pt
         options:
           values:
             - { value: tupyjo-pt, label: Tupyjó → Português }
             - { value: pt-tupyjo, label: Português → Tupyjó }
-      - name: target_word
-        label: Palavra atual (somente para corrigir ou excluir)
-        type: string
-        description: Informe a palavra exatamente como aparece no dicionário. Para adicionar, deixe vazio.
-      - name: target_definition
-        label: Definição atual (opcional)
-        type: text
-        description: Use para distinguir um verbete quando a mesma palavra aparece mais de uma vez.
       - name: word
-        label: Palavra / verbete
+        label: Palavra
         type: string
-        description: Para adicionar, informe a nova palavra. Para corrigir, informe a forma final.
+        required: true
+        description: Digite o verbete exatamente como deve aparecer no dicionário.
       - name: part_of_speech
         label: Classe gramatical
         type: string
-        description: Ex.: Sub, Verbo, Adj, Adv. Mantenha a abreviação da obra.
+        description: Ex.: Sub, Verbo, Adj, Adv. Deixe em branco quando não houver classificação.
       - name: definition
         label: Significado / tradução
         type: text
+        required: true
       - name: page
         label: Página da obra
         type: number
-      - name: editorial_note
-        label: Observação editorial (visível no repositório)
-        type: text
-        description: Não aparece no site público, mas o arquivo do repositório é público. Não inclua informações confidenciais.
 
   - name: page_sections
     label: Páginas · adicionar novos blocos de conteúdo

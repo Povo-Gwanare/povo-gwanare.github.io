@@ -90,9 +90,9 @@ content:
         label: Página da obra
         type: number
       - name: editorial_note
-        label: Nota privada de edição
+        label: Observação editorial (visível no repositório)
         type: text
-        description: Controle interno; não aparece para os visitantes.
+        description: Não aparece no site público, mas o arquivo do repositório é público. Não inclua informações confidenciais.
 
   - name: page_sections
     label: Páginas · adicionar novos blocos de conteúdo

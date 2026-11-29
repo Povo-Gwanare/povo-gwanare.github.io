@@ -6,7 +6,8 @@
   "footer_description": "Acervo digital de história, língua e memória.",
   "contact_email": "uyraasu2@gmail.com",
   "instagram_url": "https://www.instagram.com/guxtaw.alves/",
-  "logo_image": "assets/logo-gwanare.png",
-  "hero_image": "assets/imagem-principal-gwanare.jpg",
-  "author_photo": "assets/foto-autor-gustavo-monteiro-alves.png"
+  "logo_image": "/assets/logo-gwanare.png",
+  "hero_image": "/assets/imagem-principal-gwanare.jpg",
+  "author_photo": "/assets/foto-autor-gustavo-monteiro-alves.png",
+  "author_bio": "A biografia incluída na obra identifica Gustavo Monteiro Alves como autor do livro, jornalista formado pela Universidade Federal do Piauí, radialista de formação técnica e pesquisador interessado em línguas, fauna e flora brasileiras. O texto também registra sua ascendência familiar Guanaré pelo Maranhão e Tabajara pelo Ceará."
 }

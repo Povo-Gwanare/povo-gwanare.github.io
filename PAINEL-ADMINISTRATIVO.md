@@ -29,11 +29,14 @@ Adicione um item com operação "Excluir verbete", direção e palavra atual. Se
 ## Como acrescentar informação a uma página
 Abra "Páginas · adicionar novos blocos de conteúdo", clique em "Add item", escolha a página, título e texto. O texto é simples, com parágrafos separados por uma linha em branco. Marque "Publicar este bloco?" e salve.
 
+## Colaboradores
+No plano gratuito, você pode convidar colaboradores por e-mail pelo menu Collaborators do projeto; eles não precisam ter conta no GitHub. O plano Pro é necessário para criar funções personalizadas e restringir permissões por página, coleção ou branch. Como o conteúdo do repositório é público, não use o painel para guardar dados privados.
+
 ## Imagens
 No campo de imagem, escolha um arquivo existente ou envie uma nova imagem pela biblioteca. O CMS guarda a nova imagem na pasta assets do repositório e atualiza o campo de configuração.
 
 ## Publicação e segurança
-Cada salvamento é um commit no GitHub. O Pages CMS não publica o site por conta própria; o GitHub Pages publica com base no repositório. O repositório é público, portanto os conteúdos do site e os arquivos editoriais nele armazenados também são públicos. Não coloque senhas, dados privados ou anotações confidenciais no painel. O campo "Nota privada de edição" é apenas para organização editorial e também fica em um repositório público: não use para informação sensível.
+Cada salvamento é um commit no GitHub. O Pages CMS não publica o site por conta própria; o GitHub Pages publica com base no repositório. O repositório é público, portanto os conteúdos do site e os arquivos editoriais nele armazenados também são públicos. Não coloque senhas, dados privados ou anotações confidenciais no painel. O campo de observação editorial não aparece no site, mas fica armazenado em um repositório público: não use para informação sensível.
 
 ## Regra de grafia
 O título institucional deve continuar **Povo Gwanaré**. Nos textos editoriais, preserve **Guanaré** de acordo com a regra do projeto. Não altere o título do projeto ao editar conteúdos.

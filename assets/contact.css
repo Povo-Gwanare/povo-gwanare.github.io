@@ -1,0 +1,16 @@
+/* Página de contato */
+.contact-section h2{margin:.4rem 0 1.8rem}
+.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin:2rem 0}
+.contact-card{background:#fffdf8;border:1px solid #e5dccd;padding:2rem;min-width:0}
+.contact-label{font-size:.62rem;letter-spacing:.18em;color:#777900;font-weight:700}
+.contact-card h3{font:400 1.6rem Georgia,serif;color:#30251d;margin:1rem 0 .5rem}
+.contact-card p{font-size:.92rem;margin-bottom:1.5rem}
+.contact-link{display:inline-flex;gap:1.5rem;align-items:center;color:#111;border-bottom:1px solid #999900;padding-bottom:.45rem;font-weight:700;overflow-wrap:anywhere}
+.contact-link span{color:#777900}
+.contact-note{font-size:.86rem!important;color:#766b60!important;margin-top:2rem}
+.author-profile{display:grid;grid-template-columns:minmax(190px,270px) minmax(0,1fr);gap:2rem;align-items:start;margin:1.5rem 0 2rem;max-width:950px}
+.author-photo{margin:0;background:#fffdf8;border:1px solid #e5dccd;padding:.55rem}
+.author-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 28%}
+.author-photo figcaption{font-size:.75rem;letter-spacing:.04em;color:#766b60;padding:.7rem .45rem .35rem}
+.author-biography p{margin-top:0}
+@media(max-width:650px){.contact-grid{grid-template-columns:1fr}.author-profile{grid-template-columns:1fr;max-width:420px}.author-photo{max-width:270px}}

@@ -1,0 +1,50 @@
+
+:root{
+ --ink:#080808 !important; --brown:#171717 !important; --clay:#e8ed00 !important;
+ --sand:#242424 !important; --paper:#fff !important; --muted:#555 !important; --line:#dedede !important;
+}
+body{background:#fff!important;color:#090909!important}
+.site-header{background:#050505!important;color:#fff!important;border-bottom:2px solid #e8ed00!important}
+.brand strong,.brand small{color:#fff!important}
+.brand-logo{width:48px;height:48px;object-fit:contain;display:block}
+.brand-mark{display:none!important}
+nav a{color:#fff!important}
+nav a:hover,.text-link:hover{color:#e8ed00!important}
+.menu-toggle{color:#e8ed00!important}
+.hero,.history-hero,.ency-hero{
+ background-image:linear-gradient(90deg,rgba(0,0,0,.76),rgba(0,0,0,.30)),url('imagem-principal-gwanare.jpg')!important;
+ background-position:center center!important;background-size:cover!important;
+}
+.hero{min-height:650px!important}
+.hero h1,.hero h1 em{color:#fff!important}
+.hero .eyebrow,.hero-note{color:#e8ed00!important}
+.hero-lead{color:#fff!important}
+.button-light{background:#e8ed00!important;color:#050505!important;font-weight:700}
+.section-kicker,.card-label,.content-kicker,.page-label,.source-meta{color:#777900!important}
+.feature-band,.archive,.content-hero,.content-band,.grammar-hero,.documents-hero,.history-band{
+ background:#050505!important;color:#fff!important
+}
+.feature-band h2,.archive h2,.content-hero h1,.content-band h2,.grammar-hero h1,.documents-hero h1,.history-band h2{color:#fff!important}
+.light-kicker{color:#e8ed00!important}
+.text-link{color:inherit!important;border-color:#e8ed00!important}
+.text-link span,.archive-grid article>span{color:#e8ed00!important}
+.alphabet-card,.content-card,.source-card,.grammar-source,.search-panel{
+ background:#fff!important;color:#080808!important;border-color:#d8d8d8!important
+}
+.search-row button,.direction-button.active,.welcome-mark,.source-stamp{
+ background:#050505!important;color:#e8ed00!important;border-color:#050505!important
+}
+.search-row input,.ency-search input{background:#fff!important;color:#050505!important;border-color:#bbb!important}
+.entry-class,.card-label{color:#777900!important}
+.entry-card,.result-item,.territory-facts article{border-color:#ddd!important}
+footer{background:#050505!important;color:#fff!important;border-top:3px solid #e8ed00!important}
+footer p,footer small{color:#ddd!important}
+nav{color:#fff!important}
+@media(max-width:760px){
+ nav{background:#050505!important;border-color:#e8ed00!important}
+ nav a{color:#fff!important}
+}
+
+/* Ajustes finais de identidade e caminhos locais */
+.brand-logo{width:48px;height:48px;object-fit:contain;display:block;flex:0 0 48px}
+.hero{background-image:linear-gradient(90deg,rgba(0,0,0,.70),rgba(0,0,0,.22)),url('imagem-principal-gwanare.jpg')!important;background-position:center center!important;background-size:cover!important}

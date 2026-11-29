@@ -84,7 +84,7 @@ content:
       - name: part_of_speech
         label: Classe gramatical
         type: string
-        description: Ex.: Sub, Verbo, Adj, Adv. Deixe em branco quando não houver classificação.
+        description: "Ex.: Sub, Verbo, Adj, Adv. Deixe em branco quando não houver classificação."
       - name: definition
         label: Significado / tradução
         type: text

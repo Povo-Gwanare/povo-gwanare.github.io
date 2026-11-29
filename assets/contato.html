@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#30251d">
+<meta name="description" content="Entre em contato com o projeto Povo Gwanaré.">
+<title>Contato | Povo Gwanaré</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/next-content.css">
+<link rel="stylesheet" href="assets/brand-identity.css">
+<link rel="stylesheet" href="assets/contact.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html" aria-label="Povo Gwanaré, página inicial">
+<img class="brand-logo" src="assets/logo-gwanare.png" alt="Símbolo do povo Guanaré">
+<span><strong>POVO GWANARÉ</strong><small>HISTÓRIA · LÍNGUA · MEMÓRIA</small></span>
+</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav id="mainNav">
+<a href="index.html#sobre">O povo</a><a href="index.html#lingua">Língua Tupyjó</a><a href="index.html#dicionario">Dicionário</a>
+<a href="historia.html">História</a><a href="territorio.html">Território</a><a href="religiao.html">Cosmovisão</a>
+<a href="gramatica.html">Gramática</a><a href="enciclopedia.html">Enciclopédia</a><a href="documentos.html">Documentos</a>
+<a href="sobre.html">Sobre</a><a href="contato.html" aria-current="page">Contato</a>
+</nav>
+</header>
+<main>
+<section class="content-hero"><p class="content-kicker">FALE COM O PROJETO</p><h1>Entre em<br><em>contato.</em></h1><p>Este é um canal para mensagens, dúvidas, sugestões e contribuições relacionadas ao acervo digital Povo Gwanaré.</p></section>
+<section class="content-section contact-section">
+<p class="content-kicker">CANAIS DE CONTATO</p>
+<h2>Vamos<br><em>conversar.</em></h2>
+<div class="contact-grid">
+<article class="contact-card"><span class="contact-label">E-MAIL</span><h3>Envie uma mensagem</h3><p>Para dúvidas, sugestões, correções ou propostas de colaboração.</p><a class="contact-link" href="mailto:uyraasu2@gmail.com">uyraasu2@gmail.com <span>↗</span></a></article>
+<article class="contact-card"><span class="contact-label">INSTAGRAM</span><h3>Acompanhe o projeto</h3><p>Entre em contato também pelo perfil no Instagram.</p><a class="contact-link" href="https://www.instagram.com/guxtaw.alves/" target="_blank" rel="noopener noreferrer">@guxtaw.alves <span>↗</span></a></article>
+</div>
+<p class="contact-note">Ao enviar materiais, relatos ou sugestões para publicação, informe a origem do conteúdo e, quando aplicável, confirme que possui autorização para compartilhá-lo.</p>
+<div class="content-nav"><a href="sobre.html">Sobre o projeto →</a><a href="index.html">Voltar à página inicial →</a></div>
+</section>
+</main>
+<footer><div class="footer-brand">POVO GWANARÉ</div><p>Acervo digital de história, língua e memória.</p><small>Projeto em desenvolvimento · Acesso público</small></footer>
+<script>const nav=document.getElementById('mainNav');const toggle=document.getElementById('menuToggle');toggle?.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));</script>
+</body></html>

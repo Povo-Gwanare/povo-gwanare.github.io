@@ -1,25 +1,27 @@
 media:
-  input: assets/uploads
-  output: /assets/uploads
+  input: assets
+  output: /assets
+  categories: [image]
+  rename: random
 
 content:
   - name: site_settings
-    label: Configurações do site
+    label: Geral do site e imagens
     type: file
     path: data/site-settings.json
     format: json
     fields:
       - name: homepage_lead
-        label: Texto principal da página inicial
+        label: Texto de abertura da página inicial
         type: text
       - name: intro_lead
-        label: Texto de apresentação
+        label: Apresentação principal
         type: text
       - name: intro_detail
         label: Complemento da apresentação
         type: text
       - name: language_description
-        label: Texto da seção Língua Tupyjó
+        label: Descrição da língua Tupyjó
         type: text
       - name: footer_description
         label: Texto do rodapé
@@ -28,10 +30,10 @@ content:
         label: E-mail de contato
         type: string
       - name: instagram_url
-        label: Endereço do Instagram
+        label: Link do Instagram
         type: string
       - name: logo_image
-        label: Logotipo do site
+        label: Logotipo
         type: image
       - name: hero_image
         label: Fotografia principal
@@ -39,41 +41,48 @@ content:
       - name: author_photo
         label: Foto do autor
         type: image
+      - name: author_bio
+        label: Biografia do autor
+        type: text
 
   - name: dictionary_edits
-    label: Dicionário · adicionar e corrigir verbetes
+    label: Dicionário · verbetes e correções
     type: file
     path: data/dictionary-edits.json
     format: json
     list: true
     fields:
       - name: action
-        label: O que deseja fazer?
+        label: Operação
         type: select
         options:
           values:
-            - { value: adicionar, label: Adicionar novo verbete }
+            - { value: adicionar, label: Adicionar verbete }
             - { value: corrigir, label: Corrigir verbete existente }
             - { value: excluir, label: Excluir verbete }
       - name: direction
-        label: Sentido do dicionário
+        label: Direção
         type: select
         options:
           values:
             - { value: tupyjo-pt, label: Tupyjó → Português }
             - { value: pt-tupyjo, label: Português → Tupyjó }
       - name: target_word
-        label: Palavra original (para corrigir ou excluir)
+        label: Palavra atual (somente para corrigir ou excluir)
         type: string
-        description: Para corrigir ou excluir, informe exatamente como a palavra aparece atualmente no dicionário. Para adicionar, deixe vazio.
+        description: Informe a palavra exatamente como aparece no dicionário. Para adicionar, deixe vazio.
+      - name: target_definition
+        label: Definição atual (opcional)
+        type: text
+        description: Use para distinguir um verbete quando a mesma palavra aparece mais de uma vez.
       - name: word
         label: Palavra / verbete
         type: string
-        description: Para adicionar, informe a nova palavra. Para corrigir, informe a forma final desejada.
+        description: Para adicionar, informe a nova palavra. Para corrigir, informe a forma final.
       - name: part_of_speech
         label: Classe gramatical
         type: string
-        description: Ex.: Sub, Verbo, Adj, Adv. Preserve a abreviação usada na obra.
+        description: Ex.: Sub, Verbo, Adj, Adv. Mantenha a abreviação da obra.
       - name: definition
         label: Significado / tradução
         type: text
@@ -81,11 +90,49 @@ content:
         label: Página da obra
         type: number
       - name: editorial_note
-        label: Observação privada de edição
+        label: Nota privada de edição
         type: text
-        description: Campo de controle editorial; não é exibido aos visitantes.
+        description: Controle interno; não aparece para os visitantes.
 
-  - name: pages
+  - name: page_sections
+    label: Páginas · adicionar novos blocos de conteúdo
+    type: file
+    path: data/page-sections.json
+    format: json
+    list: true
+    fields:
+      - name: page
+        label: Em qual página?
+        type: select
+        options:
+          values:
+            - { value: index, label: Página inicial }
+            - { value: historia, label: História }
+            - { value: territorio, label: Território }
+            - { value: religiao, label: Cosmovisão }
+            - { value: gramatica, label: Gramática }
+            - { value: enciclopedia, label: Enciclopédia }
+            - { value: documentos, label: Documentos }
+            - { value: sobre, label: Sobre o projeto }
+            - { value: contato, label: Contato }
+      - name: active
+        label: Publicar este bloco?
+        type: boolean
+        default: true
+      - name: order
+        label: Ordem (número menor aparece primeiro)
+        type: number
+      - name: eyebrow
+        label: Identificação pequena (opcional)
+        type: string
+      - name: heading
+        label: Título do bloco
+        type: string
+      - name: body
+        label: Texto do bloco
+        type: text
+
+  - name: pages_advanced
     label: Páginas do site · editor avançado
     type: group
     items:

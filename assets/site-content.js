@@ -1,6 +1,14 @@
 (() => {
   'use strict';
 
+  if (!document.querySelector('link[data-site-content-style]')) {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = 'assets/site-content.css';
+    css.dataset.siteContentStyle = 'true';
+    document.head.appendChild(css);
+  }
+
   const text = (selector, value) => {
     if (typeof value !== 'string' || !value.trim()) return;
     document.querySelectorAll(selector).forEach(node => { node.textContent = value; });

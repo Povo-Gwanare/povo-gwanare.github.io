@@ -45,7 +45,7 @@ content:
         label: Biografia do autor
         type: text
 
-  - name: dictionary_entries
+  - name: dictionary_edits
     label: Dicionário · adicionar verbetes
     type: collection
     path: data/dictionary-entries

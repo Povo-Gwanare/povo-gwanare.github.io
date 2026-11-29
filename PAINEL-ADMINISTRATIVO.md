@@ -1,42 +1,37 @@
-# Painel de administração do Povo Gwanaré
+# Painel administrativo do Povo Gwanaré
 
 ## Acesso
-Entre em https://app.pagescms.org/ e escolha "Sign in with GitHub". Autorize o Pages CMS a acessar a organização **Povo-Gwanare** e o repositório **povo-gwanare.github.io**. Se o repositório não aparecer, abra a instalação do Pages CMS nas configurações da sua conta/organização GitHub e habilite esse repositório.
+Entre em https://app.pagescms.org/ e escolha "Sign in with GitHub". Abra a organização **Povo-Gwanare** e o repositório **povo-gwanare.github.io**. Se a configuração parecer antiga, feche a aba do CMS e abra novamente o projeto para recarregar o arquivo `.pages.yml`.
 
-## O que editar
-- **Geral do site e imagens**: textos principais da página inicial, e-mail, Instagram, logo, fotografia principal, foto e biografia do autor.
-- **Dicionário · verbetes e correções**: use "Add item" para criar uma operação de adicionar, corrigir ou excluir. O arquivo original com os 11.411 verbetes permanece preservado. As operações são aplicadas pelo site por cima da base.
-- **Páginas · adicionar novos blocos de conteúdo**: permite acrescentar uma seção nova a qualquer página sem editar HTML. Escolha a página, marque para publicar, informe título e texto.
-- **Páginas do site · editor avançado**: abre o HTML da página. É para ajustes estruturais; prefira os campos e blocos acima para alterações editoriais comuns.
+## Adicionar verbetes ao dicionário
+1. No menu do Pages CMS, abra **Dicionário · adicionar verbetes**.
+2. Clique em **Adicionar verbete** ou **New entry**.
+3. Em **Sentido do dicionário**, escolha:
+   - **Tupyjó → Português**: a palavra será em Tupyjó e o significado/tradução em português.
+   - **Português → Tupyjó**: a palavra será em português e o significado/tradução em Tupyjó.
+4. Preencha **Palavra** e **Significado / tradução**. A classe gramatical e a página da obra são opcionais.
+5. Salve/publice a entrada. O Pages CMS cria um commit no GitHub.
+6. Depois que a publicação do GitHub Pages terminar, o novo verbete aparecerá na pesquisa do site. No celular, atualize a página; se necessário, feche e abra novamente o navegador.
 
-## Como adicionar um verbete
-1. Abra "Dicionário · verbetes e correções" e clique em "Add item".
-2. Em "Operação", escolha "Adicionar verbete".
-3. Selecione a direção correta: Tupyjó → Português ou Português → Tupyjó.
-4. Preencha palavra, classe gramatical (se houver), definição/tradução e página da obra (se souber).
-5. Salve. O Pages CMS cria um commit; o GitHub Pages publica a atualização automaticamente depois do processamento.
+Cada verbete é guardado em um arquivo JSON próprio na pasta `data/dictionary-entries`. O site consulta essa pasta e acrescenta os registros à base original sem reescrever os 11.411 registros do dicionário principal.
 
-## Como corrigir um verbete
-1. Pesquise a palavra no site para copiar a grafia atual.
-2. No painel, adicione um item com operação "Corrigir verbete existente".
-3. Escolha a mesma direção e informe a palavra atual no campo "Palavra atual".
-4. Preencha apenas os campos que deseja alterar. Se a palavra aparece mais de uma vez, informe também a definição atual para identificar exatamente o registro.
-5. Salve.
+## Como corrigir ou retirar um novo verbete
+Abra **Dicionário · adicionar verbetes**, localize a entrada na lista e edite-a para corrigir os campos. Para removê-la, use a opção de excluir a entrada. A remoção de um arquivo criado nessa coleção retira somente esse acréscimo; não apaga verbetes da obra-base.
 
-## Como excluir um verbete
-Adicione um item com operação "Excluir verbete", direção e palavra atual. Se houver duplicatas, use também "Definição atual".
+## Importante sobre verbetes que já fazem parte da obra
+A coleção foi desenhada para cadastrar novos registros sem alterar a base original. Não use a função de excluir uma entrada dessa coleção para tentar excluir um registro original da obra, pois ela só remove cadastros adicionais. Correções ou exclusões da base original exigem uma operação editorial separada.
 
-## Como acrescentar informação a uma página
-Abra "Páginas · adicionar novos blocos de conteúdo", clique em "Add item", escolha a página, título e texto. O texto é simples, com parágrafos separados por uma linha em branco. Marque "Publicar este bloco?" e salve.
+## Geral do site e imagens
+Em **Geral do site e imagens**, altere os textos configurados da página inicial, o e-mail, Instagram, logotipo, fotografia principal, foto e biografia do autor.
+
+## Páginas · adicionar novos blocos de conteúdo
+Use essa área para acrescentar uma nova seção a uma página. Escolha a página, marque para publicar e informe título e texto. Os blocos são acrescentados ao final do conteúdo já existente.
+
+## Páginas do site · editor avançado
+Esta seção permite editar o HTML integral das páginas. Use apenas para alterações estruturais. Para atualizações comuns, prefira os campos e blocos do CMS.
 
 ## Colaboradores
-No plano gratuito, você pode convidar colaboradores por e-mail pelo menu Collaborators do projeto; eles não precisam ter conta no GitHub. O plano Pro é necessário para criar funções personalizadas e restringir permissões por página, coleção ou branch. Como o conteúdo do repositório é público, não use o painel para guardar dados privados.
-
-## Imagens
-No campo de imagem, escolha um arquivo existente ou envie uma nova imagem pela biblioteca. O CMS guarda a nova imagem na pasta assets do repositório e atualiza o campo de configuração.
-
-## Publicação e segurança
-Cada salvamento é um commit no GitHub. O Pages CMS não publica o site por conta própria; o GitHub Pages publica com base no repositório. O repositório é público, portanto os conteúdos do site e os arquivos editoriais nele armazenados também são públicos. Não coloque senhas, dados privados ou anotações confidenciais no painel. O campo de observação editorial não aparece no site, mas fica armazenado em um repositório público: não use para informação sensível.
+Os colaboradores autorizados no Pages CMS podem preencher os formulários e salvar alterações no repositório. Como o repositório do site é público, os conteúdos cadastrados também ficam públicos. Não salve senhas, dados pessoais privados nem notas confidenciais no painel.
 
 ## Regra de grafia
-O título institucional deve continuar **Povo Gwanaré**. Nos textos editoriais, preserve **Guanaré** de acordo com a regra do projeto. Não altere o título do projeto ao editar conteúdos.
+O título institucional e a marca devem continuar **Povo Gwanaré**. Nos textos editoriais, preserve **Guanaré** quando essa for a grafia apresentada na obra original.
